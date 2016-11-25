@@ -1,4 +1,3 @@
-# Configuration
 * Edit */etc/ddns-updater/ddns.conf*
 
 ## Section DDNS
